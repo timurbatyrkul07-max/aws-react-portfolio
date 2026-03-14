@@ -1,0 +1,68 @@
+:root {
+  --text: #5d5347;
+  --text-h: #1c1712;
+  --bg: #f6f1ea;
+  --panel: rgba(255, 252, 247, 0.92);
+  --card: #fffaf4;
+  --border: #dfd3c3;
+  --accent: #a24b2a;
+  --soft-accent: #f3e0d2;
+  --shadow: 0 18px 40px rgba(88, 63, 42, 0.08);
+  --sans: 'Avenir Next', 'Segoe UI', sans-serif;
+  --heading: 'Georgia', 'Times New Roman', serif;
+
+  font: 18px/1.6 var(--sans);
+  color: var(--text);
+  background:
+    radial-gradient(circle at top, rgba(255, 255, 255, 0.65), transparent 35%),
+    linear-gradient(180deg, #f8f2ea 0%, #f2e7d9 100%);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+}
+
+#root {
+  width: 1100px;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+h1,
+h2 {
+  font-family: var(--heading);
+  color: var(--text-h);
+  line-height: 1.1;
+}
+
+h1 {
+  margin: 0 0 20px;
+  font-size: clamp(2.8rem, 5vw, 4.8rem);
+}
+
+h2 {
+  margin: 0;
+  font-size: clamp(2rem, 3vw, 2.8rem);
+}
+
+p {
+  margin: 0;
+}
